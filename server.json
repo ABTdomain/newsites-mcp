@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ABTdomain/newsites",
+  "title": "newsites.io",
+  "description": "Find websites launched in the last 30 days by topic, category, platform, extension or launch date.",
+  "version": "1.0.0",
+  "websiteUrl": "https://newsites.io/mcp-server",
+  "repository": {
+    "url": "https://github.com/ABTdomain/newsites-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://newsites.io/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.newsites.io/mcp"
+    }
+  ]
+}

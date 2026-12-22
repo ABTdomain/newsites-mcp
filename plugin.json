@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "newsites",
+  "version": "1.0.0",
+  "description": "Find websites launched in the last 30 days by topic, category, platform, extension or launch date.",
+  "author": {
+    "name": "Lyalpha GmbH",
+    "url": "https://newsites.io"
+  },
+  "homepage": "https://newsites.io/mcp-server",
+  "repository": "https://github.com/ABTdomain/newsites-mcp",
+  "keywords": [
+    "new-websites",
+    "website-search",
+    "lead-generation",
+    "market-research",
+    "competitor-research",
+    "domains",
+    "mcp"
+  ]
+}
