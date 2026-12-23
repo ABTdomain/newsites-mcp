@@ -54,6 +54,7 @@ You need a [newsites.io account](https://newsites.io/register) with a verified e
 
 - **Claude:** add it from the [Claude directory](https://claude.ai/directory/newsites) and sign in. No key needed.
 - **ChatGPT:** paste the address and sign in. No key needed.
+- **Grok Build:** add it from the [Grok Build Directory](https://grok-build.directory/plugins/newsitesio) or with one command, then sign in. No key needed.
 - **Claude Code and Cursor:** use an API key. Generate it in your account under [MCP & API key](https://newsites.io/settings/apps) and put it in place of `YOUR_KEY` below.
 
 ### Add the MCP server to Claude
@@ -97,6 +98,17 @@ Add this to `~/.cursor/mcp.json`:
 ```
 
 Keep a file that contains your key out of version control.
+
+### Grok Build MCP setup
+
+1. Open [newsites.io in the Grok Build Directory](https://grok-build.directory/plugins/newsitesio) and choose **Add to Grok Build**.
+2. Sign in with your newsites.io account and allow access.
+
+Or add it from the command line. Grok Build opens your browser for the sign-in on first use:
+
+```bash
+grok mcp add --transport http newsites https://api.newsites.io/mcp
+```
 
 ### Other clients
 
