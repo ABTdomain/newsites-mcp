@@ -1,0 +1,11 @@
+{
+  "name": "newsites",
+  "version": "1.0.0",
+  "description": "Find websites launched in the last 30 days by topic, category, platform, extension or launch date.",
+  "mcpServers": {
+    "newsites": {
+      "url": "https://api.newsites.io/mcp",
+      "type": "http"
+    }
+  }
+}
