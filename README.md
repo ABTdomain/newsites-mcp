@@ -60,7 +60,7 @@ You need a [newsites.io account](https://newsites.io/register) with a verified e
 
 On the web or in the desktop app:
 
-1. Open [newsites.io in the Claude directory](https://claude.ai/directory/newsites) and add it.
+1. Open [newsites.io in the Claude directory](https://claude.ai/directory/newsites), then choose **Connect** or **Add**, whichever the page shows.
 2. Sign in with your newsites.io account and allow access.
 
 If the directory page does not work for you, add the address by hand:
