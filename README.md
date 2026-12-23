@@ -1,3 +1,5 @@
+[![Claude Directory](https://img.shields.io/badge/Claude-Directory-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/directory/newsites)
+
 # New Website List: Websites Launched in the Last 30 Days
 
 A list of new websites that went live in the last 30 days. Ask Claude, ChatGPT or Cursor for the ones you want: by topic, category, platform, domain extension or launch date.
@@ -50,12 +52,18 @@ Ask in your own words; the assistant picks the filters.
 
 You need a [newsites.io account](https://newsites.io/register) with a verified email address. A free account works.
 
-- **Claude and ChatGPT:** paste the address and sign in. No key needed.
+- **Claude:** add it from the [Claude directory](https://claude.ai/directory/newsites) and sign in. No key needed.
+- **ChatGPT:** paste the address and sign in. No key needed.
 - **Claude Code and Cursor:** use an API key. Generate it in your account under [MCP & API key](https://newsites.io/settings/apps) and put it in place of `YOUR_KEY` below.
 
 ### Add the MCP server to Claude
 
 On the web or in the desktop app:
+
+1. Open [newsites.io in the Claude directory](https://claude.ai/directory/newsites) and add it.
+2. Sign in with your newsites.io account and allow access.
+
+If the directory page does not work for you, add the address by hand:
 
 1. Open [Claude connectors](https://claude.ai/customize/connectors), choose **+ Add**, then **Add custom connector**.
 2. Paste `https://api.newsites.io/mcp` as the server URL.
