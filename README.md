@@ -39,6 +39,7 @@ Ask in your own words; the assistant picks the filters.
 | Category and subcategory | new business websites, travel, health, technology, food, real estate |
 | Site type | new online stores, web apps and tools, service websites, content sites, communities |
 | Platform | new WordPress sites, Shopify, WooCommerce, Wix, Squarespace, Webflow, Framer |
+| Front-end framework | new Next.js websites, Vite, Astro, Nuxt, Angular, Gatsby |
 | Domain extension | .com, .ai, .io |
 | Language | English (the default), Spanish, French, German, Italian |
 | Launch date | any day in the last 30 days |
@@ -98,7 +99,7 @@ Clients that support MCP over Streamable HTTP can typically connect with the `Au
 | Tool | What it does | Cost |
 |---|---|---|
 | `search_new_websites` | Finds recently launched websites, newest first | 1 search |
-| `list_filter_values` | Lists the categories, platforms and other values a search accepts | Free |
+| `list_filter_values` | Lists the categories, platforms, frameworks and other values a search accepts | Free |
 | `account_quota` | Shows your plan and the searches you have left | Free |
 
 All three only read. They cannot change your account, your password or your payments.
