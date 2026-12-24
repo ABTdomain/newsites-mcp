@@ -1,8 +1,8 @@
 [![Claude Directory](https://img.shields.io/badge/Claude-Directory-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/directory/newsites)
 
-# New Website List: Websites Launched in the Last 30 Days
+# New Websites List: Newly Launched Websites from the Last 30 Days
 
-A list of new websites that went live in the last 30 days. Ask Claude, ChatGPT or Cursor for the ones you want: by topic, category, platform, domain extension or launch date.
+A new websites list you can search from your AI assistant. Ask Claude, ChatGPT or Cursor for newly launched websites from the last 30 days: by topic, category, platform, domain extension or launch date.
 
 You ask:
 
