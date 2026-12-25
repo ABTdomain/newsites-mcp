@@ -149,6 +149,10 @@ Combine a category with words that describe what the website does, for example "
 
 Yes, it's free.
 
+### How do I get more results?
+
+Ask your assistant for more. On [newsites.io](https://newsites.io) the same account opens more websites per search, and Pro exports them as CSV.
+
 ### How do I disconnect?
 
 In your account under [MCP & API key](https://newsites.io/settings/apps): **Disconnect** for a sign-in, **Revoke** for a key.
