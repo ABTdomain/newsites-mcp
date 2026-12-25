@@ -1,6 +1,6 @@
 [![Claude Directory](https://img.shields.io/badge/Claude-Directory-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/directory/newsites)
 
-# New Websites List with Free Search: Newly Launched Websites from the Last 30 Days
+# New Websites List: Newly Launched Websites from the Last 30 Days
 
 A new websites list you can search from your AI assistant. Ask Claude, ChatGPT or Cursor for newly launched websites from the last 30 days: by topic, category, platform, domain extension or launch date.
 
@@ -123,7 +123,7 @@ grok mcp add --transport http newsites https://api.newsites.io/mcp
 
 ### Other clients
 
-Clients that support MCP over Streamable HTTP can connect with the `Authorization` header or with the sign-in.
+Clients that support MCP over Streamable HTTP can typically connect with the `Authorization` header, and in most cases with the sign-in too.
 
 ## Tools
 
