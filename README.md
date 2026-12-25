@@ -1,6 +1,6 @@
 [![Claude Directory](https://img.shields.io/badge/Claude-Directory-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/directory/newsites)
 
-# New Websites List: Newly Launched Websites from the Last 30 Days
+# New Websites List with Free Search: Newly Launched Websites from the Last 30 Days
 
 A new websites list you can search from your AI assistant. Ask Claude, ChatGPT or Cursor for newly launched websites from the last 30 days: by topic, category, platform, domain extension or launch date.
 
@@ -65,7 +65,7 @@ On the web or in the desktop app:
 1. Open [newsites.io in the Claude directory](https://claude.ai/directory/newsites), then choose **Connect** or **Add**, whichever the page shows.
 2. Sign in with your newsites.io account and allow access.
 
-If the directory page does not work for you, add the address by hand:
+Or add the address by hand:
 
 1. Open [Claude connectors](https://claude.ai/customize/connectors), choose **+ Add**, then **Add custom connector**.
 2. Paste `https://api.newsites.io/mcp` as the server URL.
@@ -123,7 +123,7 @@ grok mcp add --transport http newsites https://api.newsites.io/mcp
 
 ### Other clients
 
-Clients that support MCP over Streamable HTTP can typically connect with the `Authorization` header, and in most cases with the sign-in too.
+Clients that support MCP over Streamable HTTP can connect with the `Authorization` header or with the sign-in.
 
 ## Tools
 
@@ -147,11 +147,7 @@ Combine a category with words that describe what the website does, for example "
 
 ### Is it free?
 
-A free account works. The assistant uses the same searches as your account on the website: each search counts, also when it repeats an earlier one or finds nothing. See the [plans](https://newsites.io/pricing).
-
-### Can I get the whole list at once?
-
-No. One answer holds a limited number of websites, and the next ones are another search. Current limits are on the [MCP page](https://newsites.io/mcp-server).
+Yes, it's free.
 
 ### How do I disconnect?
 
