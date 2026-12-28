@@ -1,5 +1,7 @@
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abtdomain-newsites-mcp-2d5f8f6f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abtdomain-newsites-mcp-2d5f8f6f)
 
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
+
 [![Claude Directory](https://img.shields.io/badge/Claude-Directory-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/directory/newsites)
 
 # New Websites List: Newly Launched Websites from the Last 30 Days
